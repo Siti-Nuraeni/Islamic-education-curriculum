@@ -1,0 +1,186 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.page { max-width: 780px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+.hero { border-bottom: 0.5px solid var(--border); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+.hero-tag { display: inline-block; background: var(--bg-accent); color: var(--text-accent); font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: 99px; margin-bottom: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.hero h1 { font-size: 22px; font-weight: 500; color: var(--text-primary); line-height: 1.3; margin-bottom: 0.75rem; }
+.hero-desc { font-size: 14px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1rem; }
+.hero-meta { font-size: 13px; color: var(--text-muted); }
+.meta-row { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 0.75rem; }
+.meta-item { font-size: 13px; color: var(--text-muted); display: flex; align-items: center; gap: 6px; }
+.meta-item i { font-size: 15px; color: var(--text-secondary); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-bottom: 2rem; }
+.stat { background: var(--surface-1); border-radius: var(--radius); padding: 0.75rem 1rem; }
+.stat-label { font-size: 12px; color: var(--text-muted); margin-bottom: 4px; }
+.stat-value { font-size: 20px; font-weight: 500; color: var(--text-primary); }
+.module-block { margin-bottom: 2rem; }
+.module-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 0.75rem; }
+.module-badge { min-width: 36px; height: 36px; border-radius: var(--radius); display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 500; flex-shrink: 0; }
+.m1 { background: #CECBF6; color: #3C3489; }
+.m2 { background: #9FE1CB; color: #085041; }
+.m3 { background: #F5C4B3; color: #712B13; }
+.m4 { background: #F4C0D1; color: #72243E; }
+.m5 { background: #B5D4F4; color: #0C447C; }
+.module-title { font-size: 16px; font-weight: 500; color: var(--text-primary); line-height: 1.3; }
+.module-meta { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+.arabic { font-size: 13px; color: var(--text-secondary); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; table-layout: fixed; }
+th { text-align: left; padding: 8px 10px; background: var(--surface-1); color: var(--text-secondary); font-weight: 500; border-bottom: 0.5px solid var(--border); }
+td { padding: 8px 10px; border-bottom: 0.5px solid var(--border); vertical-align: top; color: var(--text-primary); line-height: 1.5; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: var(--surface-1); }
+.week-label { font-weight: 500; color: var(--text-secondary); }
+.pillar-pill { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 99px; border: 0.5px solid var(--border); color: var(--text-secondary); background: var(--surface-1); }
+.obj-list { display: flex; flex-direction: column; gap: 3px; }
+.obj-tag { font-size: 11px; padding: 1px 6px; border-radius: 4px; display: inline-block; width: fit-content; }
+.cog { background: #E6F1FB; color: #185FA5; }
+.aff { background: #E1F5EE; color: #0F6E56; }
+.psy { background: #FAEEDA; color: #854F0B; }
+.table-wrap { border: 0.5px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+</style>
+
+<div class="page">
+  <div class="hero">
+    <span class="hero-tag">Curriculum Portfolio</span>
+    <h1>Integrated Islamic Curriculum for Primary School</h1>
+    <p class="hero-desc">This curriculum is a structured, values-centred learning programme designed to develop Islamic knowledge, character, and practice in primary school children aged 6–12. Organised around three pedagogical pillars — holistic development, modern relevance, and practical application — it integrates Bloom's Taxonomy across cognitive, affective, and psychomotor domains. Each of the five modules covers a distinct area of Islamic education, from foundational belief (Keimanan) to Quranic tafseer, and progresses through six sessions of 60 minutes each. Assessment is rooted in real-world application, portfolio artefacts, and self-reflection, rather than rote testing.</p>
+    <div class="hero-meta">Prepared by Siti Nuraeni, M.Ed., CTP · 2026</div>
+    <div class="meta-row">
+      <div class="meta-item"><i class="ti ti-users" aria-hidden="true"></i>Ages 6–12, Years 1–6</div>
+      <div class="meta-item"><i class="ti ti-calendar" aria-hidden="true"></i>30 sessions · 60 min each</div>
+      <div class="meta-item"><i class="ti ti-layout-grid" aria-hidden="true"></i>5 modules · 6 sessions per module</div>
+      <div class="meta-item"><i class="ti ti-school" aria-hidden="true"></i>On-site / blended delivery</div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="stat-label">Modules</div><div class="stat-value">5</div></div>
+    <div class="stat"><div class="stat-label">Total sessions</div><div class="stat-value">30</div></div>
+    <div class="stat"><div class="stat-label">Hours</div><div class="stat-value">30</div></div>
+    <div class="stat"><div class="stat-label">Year groups</div><div class="stat-value">1–6</div></div>
+    <div class="stat"><div class="stat-label">Framework</div><div class="stat-value" style="font-size:13px;padding-top:4px;">Bloom's Taxonomy</div></div>
+  </div>
+
+  <div class="module-block">
+    <div class="module-header">
+      <div class="module-badge m1">M1</div>
+      <div>
+        <div class="module-title">Islamic Belief (Keimanan)</div>
+        <div class="module-meta">Years 1–6 · 6 sessions · <span class="arabic">أركان الإيمان</span></div>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th style="width:110px">Week / Topic</th><th style="width:130px">Pillar</th><th>Learning Objectives</th><th style="width:140px">Assessment</th></tr></thead>
+        <tbody>
+          <tr><td class="week-label">W1 · What is Iman?</td><td><span class="pillar-pill">Holistic</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Name six Pillars of Iman</span><span class="obj-tag aff">Aff: Express personal connection to belief</span><span class="obj-tag psy">Psy: Draw heart-tongue-action triangle</span></div></td><td>Iman Pledge Card displayed on classroom wall</td></tr>
+          <tr><td class="week-label">W2 · Tauhid</td><td><span class="pillar-pill">Holistic</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Explain Tauhid, identify 10 Asma ul-Husna</span><span class="obj-tag aff">Aff: Express gratitude (Shukur)</span><span class="obj-tag psy">Psy: Create illustrated Asma ul-Husna booklet</span></div></td><td>The Thank-You Tree — collaborative class display</td></tr>
+          <tr><td class="week-label">W3 · Angels</td><td><span class="pillar-pill">Modern Relevance</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Describe roles of Raqib and Atid</span><span class="obj-tag aff">Aff: Feel safe through angel accountability</span><span class="obj-tag psy">Psy: Maintain Good Deeds Journal one week</span></div></td><td>Secret Kindness Challenge journal</td></tr>
+          <tr><td class="week-label">W4 · Holy Books</td><td><span class="pillar-pill">Practical</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Explain why Allah sent different books</span><span class="obj-tag aff">Aff: Develop reverence for the Quran</span><span class="obj-tag psy">Psy: Practise correct Quran handling</span></div></td><td>My Quran Verse — illustrated ayah + reflection</td></tr>
+          <tr><td class="week-label">W5 · Prophets & Day of Judgement</td><td><span class="pillar-pill">Holistic</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Sequence five prophets chronologically</span><span class="obj-tag aff">Aff: Feel hope and responsibility</span><span class="obj-tag psy">Psy: Construct prophet storyboard</span></div></td><td>Prophet Storyboard Portfolio (comic strip)</td></tr>
+          <tr><td class="week-label">W6 · Synthesis</td><td><span class="pillar-pill">All Three</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Summarise all six Pillars in own words</span><span class="obj-tag aff">Aff: Commit to one act per pillar</span><span class="obj-tag psy">Psy: Present in gallery walk format</span></div></td><td>Portfolio self-assessment + Iman goal-setting</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="module-block">
+    <div class="module-header">
+      <div class="module-badge m2">M2</div>
+      <div>
+        <div class="module-title">Islamic Ethics & Practice (Akhlaq & Fiqh)</div>
+        <div class="module-meta">Years 2–6 · 6 sessions · <span class="arabic">الأخلاق الكريمة</span></div>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th style="width:110px">Week / Topic</th><th style="width:130px">Pillar</th><th>Learning Objectives</th><th style="width:140px">Assessment</th></tr></thead>
+        <tbody>
+          <tr><td class="week-label">W1 · Adab</td><td><span class="pillar-pill">Holistic</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Identify three levels of adab</span><span class="obj-tag aff">Aff: Feel impact of good vs poor adab</span><span class="obj-tag psy">Psy: Role-play greetings and respectful speech</span></div></td><td>Adab Pledge Card — laminated on desk</td></tr>
+          <tr><td class="week-label">W2 · Amanah & Sidq</td><td><span class="pillar-pill">Modern Relevance</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Define amanah and sidq with evidence</span><span class="obj-tag aff">Aff: Recognise emotional cost of dishonesty</span><span class="obj-tag psy">Psy: Role-play honest friend scenarios</span></div></td><td>Honesty Scenario Response Sheet (4 scenarios)</td></tr>
+          <tr><td class="week-label">W3 · Halal & Haram</td><td><span class="pillar-pill">Practical</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Distinguish halal from haram in food/media</span><span class="obj-tag aff">Aff: Build confidence to choose halal</span><span class="obj-tag psy">Psy: Sorting game with real product labels</span></div></td><td>Conscious Choices Journal with parent signature</td></tr>
+          <tr><td class="week-label">W4 · Ibadah</td><td><span class="pillar-pill">Holistic</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Recall wudu steps and salah postures</span><span class="obj-tag aff">Aff: Experience salah as connection, not obligation</span><span class="obj-tag psy">Psy: Demonstrate correct wudu sequence</span></div></td><td>Wudu Checklist self-assessment + home practice</td></tr>
+          <tr><td class="week-label">W5 · Digital Ethics</td><td><span class="pillar-pill">Modern Relevance</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Identify three Islamic online principles</span><span class="obj-tag aff">Aff: Feel responsible for digital footprint</span><span class="obj-tag psy">Psy: Create Digital Ethics Poster</span></div></td><td>Digital Pledge Statement — signed and shared with parents</td></tr>
+          <tr><td class="week-label">W6 · Synthesis</td><td><span class="pillar-pill">All Three</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Summarise five values with Quranic evidence</span><span class="obj-tag aff">Aff: Commit to visible character change</span><span class="obj-tag psy">Psy: Design and present Values Charter</span></div></td><td>Values Charter — Module 2 capstone portfolio</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="module-block">
+    <div class="module-header">
+      <div class="module-badge m3">M3</div>
+      <div>
+        <div class="module-title">Islamic History & Civilisation</div>
+        <div class="module-meta">Years 3–6 · 6 sessions · <span class="arabic">الحضارة الإسلامية</span></div>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th style="width:110px">Week / Topic</th><th style="width:130px">Pillar</th><th>Learning Objectives</th><th style="width:140px">Assessment</th></tr></thead>
+        <tbody>
+          <tr><td class="week-label">W1 · Hijrah</td><td><span class="pillar-pill">Holistic</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Sequence key Hijrah events</span><span class="obj-tag aff">Aff: Feel courage required to leave for purpose</span><span class="obj-tag psy">Psy: Build visual Hijrah timeline map</span></div></td><td>Annotated Hijrah timeline (5 events, leadership lessons)</td></tr>
+          <tr><td class="week-label">W2 · Rightly-Guided Caliphs</td><td><span class="pillar-pill">Modern Relevance</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Identify each Caliph's defining contribution</span><span class="obj-tag aff">Aff: Admire humility and justice of early leaders</span><span class="obj-tag psy">Psy: Map traits on leadership character chart</span></div></td><td>Leadership Trait Chart with modern-day examples</td></tr>
+          <tr><td class="week-label">W3 · Golden Age</td><td><span class="pillar-pill">Holistic</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Name 4 Muslim scholars and their fields</span><span class="obj-tag aff">Aff: Feel pride in Islamic intellectual heritage</span><span class="obj-tag psy">Psy: Create illustrated scholar fact file</span></div></td><td>Scholar Fact File — class "Hall of Scholars" display</td></tr>
+          <tr><td class="week-label">W4 · Architecture & Trade</td><td><span class="pillar-pill">Practical</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Describe two architectural achievements</span><span class="obj-tag aff">Aff: Appreciate Muslim contribution to global heritage</span><span class="obj-tag psy">Psy: Contribute panel to civilisation gallery</span></div></td><td>Civilisation Contribution Card for class gallery</td></tr>
+          <tr><td class="week-label">W5 · Explorers & Geographers</td><td><span class="pillar-pill">Modern Relevance</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Describe journeys of Ibn Battuta and Al-Idrisi</span><span class="obj-tag aff">Aff: Feel inspired by Muslim curiosity</span><span class="obj-tag psy">Psy: Create travel journal as Ibn Battuta</span></div></td><td>First-person Travel Journal Entry</td></tr>
+          <tr><td class="week-label">W6 · Synthesis</td><td><span class="pillar-pill">All Three</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Summarise three significant civilisation contributions</span><span class="obj-tag aff">Aff: Feel responsibility to continue Muslim excellence</span><span class="obj-tag psy">Psy: Present Pioneer Profile to class</span></div></td><td>Pioneer Profile Poster with legacy reflection</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="module-block">
+    <div class="module-header">
+      <div class="module-badge m4">M4</div>
+      <div>
+        <div class="module-title">Rasulullah ﷺ Series</div>
+        <div class="module-meta">Years 1–6 (differentiated) · 6 sessions · <span class="arabic">السيرة النبوية</span></div>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th style="width:110px">Week / Topic</th><th style="width:130px">Pillar</th><th>Learning Objectives</th><th style="width:140px">Assessment</th></tr></thead>
+        <tbody>
+          <tr><td class="week-label">W1 · Al-Amin</td><td><span class="pillar-pill">Holistic</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Recall key traits of the Prophet ﷺ before prophethood</span><span class="obj-tag aff">Aff: Choose to emulate the Prophet's ﷺ kindness</span><span class="obj-tag psy">Psy: Role-play smile, sharing, listening</span></div></td><td>Al-Amin Badge — peer-to-peer nominations</td></tr>
+          <tr><td class="week-label">W2 · First Revelation</td><td><span class="pillar-pill">Holistic</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Describe events of the first revelation</span><span class="obj-tag aff">Aff: Reflect on responding to unexpected change</span><span class="obj-tag psy">Psy: Write or draw feelings from the cave</span></div></td><td>Written Reflection on Khadijah's support</td></tr>
+          <tr><td class="week-label">W3 · Taif & the Boycott</td><td><span class="pillar-pill">Modern Relevance</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Identify three trials and the Prophet's ﷺ responses</span><span class="obj-tag aff">Aff: Feel inspired by tawakkul during hardship</span><span class="obj-tag psy">Psy: Create a Perseverance Pledge</span></div></td><td>Perseverance Pledge (3 sentences, illustrated)</td></tr>
+          <tr><td class="week-label">W4 · Brotherhood</td><td><span class="pillar-pill">Practical</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Explain Muakhah and Constitution of Madinah</span><span class="obj-tag aff">Aff: Feel warmth of inclusive community</span><span class="obj-tag psy">Psy: Classroom Muakhah pairing activity</span></div></td><td>Community Values Chart — collaboration reflection</td></tr>
+          <tr><td class="week-label">W5 · Farewell Sermon</td><td><span class="pillar-pill">Modern Relevance</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Identify three core messages: equality, rights, justice</span><span class="obj-tag aff">Aff: Feel weight and hope of the Prophet's ﷺ final words</span><span class="obj-tag psy">Psy: Design Key Message Poster</span></div></td><td>Key Message Poster with personal commitment</td></tr>
+          <tr><td class="week-label">W6 · Synthesis</td><td><span class="pillar-pill">All Three</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Summarise five prophetic character traits</span><span class="obj-tag aff">Aff: Feel genuine love and connection to the Prophet ﷺ</span><span class="obj-tag psy">Psy: Complete pledge booklet</span></div></td><td>Pledge Booklet — Module 4 capstone portfolio</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="module-block">
+    <div class="module-header">
+      <div class="module-badge m5">M5</div>
+      <div>
+        <div class="module-title">Tafseer Al-Quran</div>
+        <div class="module-meta">Years 4–6 · 6 sessions · <span class="arabic">التفسير الموضوعي</span></div>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th style="width:110px">Week / Topic</th><th style="width:130px">Pillar</th><th>Learning Objectives</th><th style="width:140px">Assessment</th></tr></thead>
+        <tbody>
+          <tr><td class="week-label">W1 · Intro to Tafseer</td><td><span class="pillar-pill">Holistic</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Define tafseer, name two classical scholars</span><span class="obj-tag aff">Aff: Feel excited to read with understanding</span><span class="obj-tag psy">Psy: Complete Tafseer Detective annotation</span></div></td><td>KWL Chart — revisited at module end</td></tr>
+          <tr><td class="week-label">W2 · Surah Al-Asr</td><td><span class="pillar-pill">Practical</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Recite and explain each ayah in own words</span><span class="obj-tag aff">Aff: Feel urgency about how they use their time</span><span class="obj-tag psy">Psy: Annotate who is at loss and who is not</span></div></td><td>Meaning in My Own Words — illustrated journal entry</td></tr>
+          <tr><td class="week-label">W3 · Al-Hujurat 49:13</td><td><span class="pillar-pill">Modern Relevance</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Explain diversity and taqwa as the only measure of worth</span><span class="obj-tag aff">Aff: Feel valued and responsible for valuing others</span><span class="obj-tag psy">Psy: Map personal identity markers to the ayah</span></div></td><td>Connection to My Life Statement (teacher feedback)</td></tr>
+          <tr><td class="week-label">W4 · Al-Baqarah 2:286</td><td><span class="pillar-pill">Holistic</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Explain "Allah does not burden a soul beyond its capacity"</span><span class="obj-tag aff">Aff: Feel relief and mercy from this promise</span><span class="obj-tag psy">Psy: Apply ayah to personal case scenario</span></div></td><td>Personal Resilience Letter to a younger student</td></tr>
+          <tr><td class="week-label">W5 · Surah Al-Inshirah</td><td><span class="pillar-pill">Modern Relevance</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Identify the repeated promise and its significance</span><span class="obj-tag aff">Aff: Feel hope and perseverance amid challenges</span><span class="obj-tag psy">Psy: Socratic seminar (Yrs 5–6) / guided reflection (Yr 4)</span></div></td><td>Private Reflection Journal (teacher reads with care)</td></tr>
+          <tr><td class="week-label">W6 · Synthesis</td><td><span class="pillar-pill">All Three</span></td><td><div class="obj-list"><span class="obj-tag cog">Cog: Select and present one personal ayah with tafseer</span><span class="obj-tag aff">Aff: Develop a personal, loving relationship with the Quran</span><span class="obj-tag psy">Psy: Create reflection journal or illustrated ayah card</span></div></td><td>Reflection Journal Portfolio — Module 5 capstone</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div style="border-top: 0.5px solid var(--border); margin-top: 2rem; padding-top: 1rem; display: flex; gap: 1.5rem; flex-wrap: wrap; font-size: 12px; color: var(--text-muted);">
+    <span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#CECBF6;margin-right:4px;vertical-align:middle;"></span>Cognitive</span>
+    <span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#9FE1CB;margin-right:4px;vertical-align:middle;"></span>Affective</span>
+    <span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#FAC775;margin-right:4px;vertical-align:middle;"></span>Psychomotor</span>
+    <span style="margin-left:auto;">Bloom's Taxonomy · 3-domain framework</span>
+  </div>
+</div>
